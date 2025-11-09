@@ -8,7 +8,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 from database import init_db, add_task, get_tasks, delete_task
 from states import AddTask
 
-TOKEN = "8033134224:AAGttPB-s-8L4tJDnR--Fa04xM9XaN2mMpg"
+TOKEN = ""
 bot = Bot(TOKEN)
 dp = Dispatcher(storage=MemoryStorage())
 
@@ -140,3 +140,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
